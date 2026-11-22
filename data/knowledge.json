@@ -188,7 +188,21 @@
       "albumUrl": "https://music.apple.com/us/artist/ali-baghbani/1828748850"
     }
   ],
-  "press": [],
+  "press": [
+{
+      "title": "Spotlight Sunday — Ali Baghbani",
+      "publisher": "Pianist Magazine",
+      "date": "2026-11-22",
+      "url": "https://www.instagram.com/p/DgC-TRUiC0Q/",
+      "description": "Pianist Magazine featured Ali Baghbani in its Spotlight Sunday, profiling his left-hand piano artistry, his RouteNote catalog of eleven releases and thirteen tracks, and his teaching of left-hand and adaptive technique.",
+      "links": {
+          "instagram": "https://www.instagram.com/p/DgC-TRUiC0Q/",
+          "facebook": "https://www.facebook.com/Pianistmagazine/posts/pfbid0WuocKe7zTd3Zgxev5iFyb56vkn5UpzwnAPXApwEcdUyr3mdNVVxCb4cj2RVqTyLnl",
+          "bluesky": "https://bsky.app/profile/pianistmagazine.bsky.social/post/3n2vrq3urkr2y",
+          "linkedin": "https://www.linkedin.com/company/pianist-magazine/posts/?feedView=all"
+      }
+  }
+  ],
   "gaps": {
     "critical": [
       "YouTube channel not confirmed — verify https://www.youtube.com/@ali666ila and add P2397 to Wikidata",
